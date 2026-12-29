@@ -91,4 +91,4 @@ Valutazione di <https://github.com/LowCarbCheck/openplate> (verificata il 30/10/
 MIT – vedi [LICENSE](LICENSE). Dati prodotti: Open Food Facts (ODbL).
 
 ---
-**Pi.Gi Service** · Via Guido Reni 8, 35133 Padova (PD) · P.IVA 05770260288 · info@pigiservice.com · PEC pigiservice@pec.it · Tel. +39 352 0966114
+**Pi.Gi Service** · Via Guido Reni 8, 35133 Padova (PD) · P.IVA 05770260288 · info@pigiservice.com · PEC pigiservice@pec.it · [Chatta con noi!](https://wa.me/393520966114?text=Ciao%20Paula%2C%20ti%20scrivo%20da%20Altrav%C3%AC) (solo messaggi WhatsApp)
